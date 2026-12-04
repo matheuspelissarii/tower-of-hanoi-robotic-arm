@@ -1,4 +1,4 @@
-# 🦾 Robotic Arm – Tower of Hanoi
+# Robotic Arm – Tower of Hanoi
 
 Project developed at **PUCPR** with the goal of building, from scratch, a robotic arm capable of automatically solving the **Tower of Hanoi** puzzle, combining electronics, mechanics, and programming in a single system.
 
@@ -6,7 +6,7 @@ The development covered every stage of a hardware project: soldering components 
 
 The biggest challenge was turning an algorithm, which normally only runs on a screen, into precise physical movements, coordinating the servos to pick up and place each disk in the correct order.
 
-## 🛠️ Technologies
+## Technologies
 
 - C / C++ (Arduino)
 - Arduino Nano
@@ -14,7 +14,7 @@ The biggest challenge was turning an algorithm, which normally only runs on a sc
 - PCB
 - Embedded systems
 
-## 🔌 Hardware
+## Hardware
 
 The arm has **4 servo motors**, one for each joint:
 
@@ -27,7 +27,7 @@ The arm has **4 servo motors**, one for each joint:
 
 > The servos should be powered by a supply suited to the current they draw, with a common GND shared with the Arduino.
 
-## 📂 Repository structure
+## Repository structure
 
 ```
 .
@@ -35,7 +35,7 @@ The arm has **4 servo motors**, one for each joint:
 └── README.md
 ```
 
-## 💻 Code: `ServoAvancado.ino`
+## Code: `ServoAvancado.ino`
 
 Sketch used to **calibrate and test** the servos through the Serial Monitor, a necessary step to find the angles for each position before automating the Tower of Hanoi.
 
@@ -87,7 +87,7 @@ void loop() {
 
 Keep in mind that `loop()` repeats indefinitely. To run the sequence only once, place the movements in `setup()` or use a control variable.
 
-## ▶️ How to use
+## How to use
 
 1. Build the circuit following the pin table above.
 2. Open `ServoAvancado.ino` in the **Arduino IDE**.
@@ -95,10 +95,10 @@ Keep in mind that `loop()` repeats indefinitely. To run the sequence only once, 
 4. Upload the sketch.
 5. Open the **Serial Monitor** at **9600 baud** and send the commands.
 
-## 🧩 Current status
+## Current status
 
 The sketch in this repository covers **calibration and manual control** of the servos. A placeholder for the Tower of Hanoi commands is already reserved in `loop()`, where the logic that calls the movement functions in the right sequence to move each disk will go.
 
-## 🎓 Context
+## Context
 
 Academic project developed at **PUCPR**.
