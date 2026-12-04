@@ -14,13 +14,6 @@ The biggest challenge was turning an algorithm, which normally only runs on a sc
 - PCB
 - Embedded systems
 
-## 📋 Project stages
-
-- [x] Soldering and assembly of the printed circuit board (PCB)
-- [x] Mechanical assembly of the arm with servo motors
-- [x] Hardware and software integration on the Arduino Nano
-- [ ] C implementation of the Tower of Hanoi algorithm to control the movements automatically
-
 ## 🔌 Hardware
 
 The arm has **4 servo motors**, one for each joint:
