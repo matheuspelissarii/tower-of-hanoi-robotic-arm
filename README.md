@@ -95,10 +95,6 @@ Keep in mind that `loop()` repeats indefinitely. To run the sequence only once, 
 4. Upload the sketch.
 5. Open the **Serial Monitor** at **9600 baud** and send the commands.
 
-## Current status
-
-The sketch in this repository covers **calibration and manual control** of the servos. A placeholder for the Tower of Hanoi commands is already reserved in `loop()`, where the logic that calls the movement functions in the right sequence to move each disk will go.
-
 ## Context
 
 Academic project developed at **PUCPR**.
