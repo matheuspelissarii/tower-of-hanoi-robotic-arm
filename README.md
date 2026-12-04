@@ -31,11 +31,11 @@ The arm has **4 servo motors**, one for each joint:
 
 ```
 .
-├── ServoAvancado.ino   # Servo calibration and manual control sketch
+├── Servo.ino   # Servo calibration and manual control sketch
 └── README.md
 ```
 
-## Code: `ServoAvancado.ino`
+## Code: `Servo.ino`
 
 Sketch used to **calibrate and test** the servos through the Serial Monitor, a necessary step to find the angles for each position before automating the Tower of Hanoi.
 
